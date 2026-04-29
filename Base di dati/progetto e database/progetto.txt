@@ -1,0 +1,15 @@
+Sviluppare un database per un cinema multisala moderno. Il sistema deve gestire le sale con la mappatura dei posti (standard, premium, VIP), gli schermi e i sistemi audio. Programma le proiezioni con film, orari, prezzi differenziati e formati (2D, 3D, IMAX). Gestisce le prenotazioni online con scelta del posto, i biglietti elettronici con QR code, gli abbonamenti e le tessere fedeltà. Include la gestione del bar con ordini prenotabili.
+
+REQUISITI DEL PROGETTO:
+Il progetto dovrà includere una relazione dettagliata contenente:
+• Progettazione Concettuale (schema E-R con entità, relazioni, attributi e vincoli)
+• Progettazione Logica (traduzione in schema relazionale)
+• Progettazione Fisica (scelta degli indici con motivazioni, calcolo del costo delle operazioni con e senza indici)
+• Normalizzazione delle relazioni  (verifica delle forme normali  3NF o BCNF)
+
+Inoltre si dovrà produrre:
+• Dump del database popolato con dati significativi
+• Schema delle tabelle in SQL (DDL completo)
+• Operazioni implementate (query SQL per le operazioni principali)
+• Trigger per il mantenimento dei vincoli di integrità
+• Stored Procedure per le operazioni complesse
