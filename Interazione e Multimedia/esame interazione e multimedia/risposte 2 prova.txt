@@ -1,0 +1,157 @@
+Sia l1 un'immagine che viene salvata in due formati diversi, uno lossy e uno lossless. Siano l2 e l3 le immagini dopo la
+decompressione dai formati lossy e lossless rispettivamente. Quale delle seguenti affermazioni è l'unica vera?
+
+c. L'MSE tra l1 e l2 è in generale diverso da 0, mentre quello tra l1 e l3 è sicuramente uguale a 0.
+
+
+Perché nel formato JPEG si preferisce lavorare su uno spazio di colore luminanza- crominanza?
+
+d. Nessuna delle precedenti
+
+Secondo il teorema di Shannon sulla compressione, che caratteristiche deve avere una sorgente discreta
+d'informazione affinché il suo bitrate minimo sia pari alla sua entropia?
+
+b. Deve essere a memoria zero.
+
+
+Dati i simboli A, B, C e D, di una sequenza arbitrariamente lunga, con quale probabilità si dovrebbero presentare tali
+simboli affinché l'entropia della sequenza sia la massima possibile?
+
+a. A: 25%; B: 25%; C:25%; D:25%.
+
+Quale tra le seguenti grandezze relative alla trasformata di Fourier sono una il quadrato dell'altra?
+
+a. Potenza spettrale e spettro.
+
+Sia l un’immagine di colore uniforme (cioè, ogni pixel presenta esattamente lo stesso valore). Quale dei seguenti
+operatori, se applicato ad l, produce un risultato tale che l = l’?
+
+b. N-Box
+
+Come viene chiamata la risposta all’impulso di un operatore lineare e shift-invariant?
+
+a. Kernel
+
+Quale tra le seguenti affermazione sulla trasformata di Fourier è l’unica vera?
+
+a. È legata al teorema della convoluzione
+
+Quali tra i seguenti operatori locali NON può essere applicato tramite convoluzione?
+
+d. Massimo
+
+Quale tra le seguenti operazioni viene di norma utilizzata per provocare uno schiarimento dell’immagine?
+
+c. Logaritmo
+
+Quale tra le seguenti codifiche per i numeri interi consecutivi 2, 3, 4, 5 NON è un gray code?
+
+a. 2:100 3:101 4:010 5:110
+
+Quale tra i seguenti tipi di dato NON dovrebbe essere compresso con una compressione LOSSY?
+
+c. Testo
+
+Quale tra le seguenti operazioni NON viene eseguita nel processo di compressione JPEG
+
+c. Calcolo della trasformata di Fourier
+
+Sia l un’immagine di colore uniforme (cioè, ogni pixel presenta esattamente lo stesso valore). Quale dei seguenti
+operatori, se applicato ad l, produce sempre un risultato l’ in cui tutti i valori sono uguali a 0?
+
+b. Laplaciano
+
+Quale tra le seguenti affermazione sulla codifica di Huffman è l’unica VERA?
+
+c. Viene utilizzata nel formato JPEG
+
+Quanto vale la potenza spettrale del coefficiente di Fourier 3 + 4i?
+
+d. 25
+
+Quale tra i seguenti operatori locali NON è in grado di attenuare il rumore impulsivo pepe?
+
+c. Minimo
+
+Sia 3, 5, 1, 3 la sequenza ottenuta codificando una codeword binaria tramite una codifica run-length. Quale, tra le
+seguenti è la codeword di partenza?
+
+b. 0 0 0 1 1 1 1 1 0 1 1 1
+
+Quale tra i seguenti operatori locali NON è lineare?
+
+b. Mediano
+
+Sia -2, 5, -2 la codifica differenziale di una quaterna. Sapendo che il primo valore non codificato è 100 quanto vale il
+quarto valore?
+
+a. 99
+
+Quale delle seguenti affermazioni sull’operatore Negativo è l’unica FALSA?
+
+c. È lineare
+
+Quale tra i seguenti filtri nel dominio delle frequenze è l’unico caratterizzato da un numero d’ordine n?
+
+a. Filtro passa-basso di Butterworth
+
+Quale delle seguenti affermazione sull’operatore Mediano è l’unica FALSA?
+
+b. È lineare
+
+Quale tra le seguenti operazioni, applicata ad un’immagine a scala di grigi a 8 bit, POTREBBE produrre immagini di
+output con colori NON presenti nell’immagine di input?
+
+c. N-Box
+
+Data la stringa AAAAABBC quale tra le seguenti tabelle di codifica, ottenute basandosi su tale stringa è
+verosimilmente stata calcolata tramite l’algoritmo di Huffman?
+
+a. A:0 B:11 C10
+
+Perché nel formato JPEG si preferisce usare lo spazio di colore YCbCr?
+
+c. Perché la luminanza e la crominanza vanno separate, dato che vengono campionate e quantizzate
+diversamente
+
+Sia H un filtro passa basso ideale di dimensione 20x20 e frequenza di taglio 4. Quanto vale H(14, 13)?
+
+c. 0
+
+Come viene chiamata la risposta all’impulso di un operatore lineare e invariante per traslazione?
+
+d. Nessuna delle precedenti
+
+Quale tra le seguenti affermazioni sul filtro passa basso Gaussiano nel dominio delle frequenze è l’unica VERA?
+
+d. Nessuna delle precedenti.
+
+Quale tra le seguenti operazioni, applicata ad un’immagine a scala di grigi a 8 bit, può produrre un’immagine di
+output con colori non presenti nell’immagine di input?
+
+a. N-Box
+
+Quale tra le seguenti affermazioni sull’operatore Laplaciano è l’unica VERA?
+
+a. È Lineare.
+
+Perché nel formato JPEG si preferisce usare lo spazio di colore YCbCr?
+
+a. Perché permette di separare luminanza e crominanza e comprimere diversamente tali elementi
+
+Quale tra le seguenti affermazioni sul filtro passa alto Gaussiano nel dominio delle frequenza è l’unica VERA?
+
+b. L’effetto della sua applicazione è simile a quello di un edge detector.
+
+La potenza spettrale di un coefficiente ottenuto tramite DFT vale 18, Da quale tra le seguenti coppie (parte reale,
+parte immaginaria) potrebbe derivare tale potenza?
+
+a. (3, 3)
+
+Quale dei seguenti costrutti descrive in maniera inequivocabile un operatore locale lineare e shift-invariant?
+
+a. Kernel.
+
+
+
+
